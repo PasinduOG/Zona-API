@@ -1,0 +1,23 @@
+{
+  "name": "zona-api",
+  "version": "1.0.0",
+  "description": "A RESTful API powered by Google's Gemini AI for text generation",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "Pasindu OG",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^1.31.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
